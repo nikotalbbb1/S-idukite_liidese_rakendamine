@@ -20,7 +20,7 @@ class Program
 
             if (valik == 1)
             {
-                Console.Write("Sisesta kütusekulu l/100km: ");
+                Console.Write("Sisesta kütus l/100km: ");
                 double kulu = double.Parse(Console.ReadLine());
 
                 Console.Write("Sisesta teepikkus meetrites: ");
@@ -37,7 +37,7 @@ class Program
             }
             else if (valik == 3)
             {
-                Console.Write("Sisesta kütusekulu l/100km: ");
+                Console.Write("Sisesta kütus l/100km: ");
                 double kulu = double.Parse(Console.ReadLine());
 
                 Console.Write("Sisesta teepikkus meetrites: ");
@@ -54,7 +54,7 @@ class Program
         Console.WriteLine("Tulemused:");
         foreach (ISõiduk sõiduk in sõidukid)
         {
-            Console.WriteLine("Kulu: " + sõiduk.ArvutaKulu());
+            Console.WriteLine("Kulu: " + sõiduk.ArvutaKulu() + " l");
             Console.WriteLine("Vahemaa: " + sõiduk.ArvutaVahemaa() + " km");
             Console.WriteLine();
         }

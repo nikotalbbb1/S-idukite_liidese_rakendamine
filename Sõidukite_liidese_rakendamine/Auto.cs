@@ -27,7 +27,7 @@ namespace Sõidukite_liidese_rakendamine
         }
         public override string ToString()
         {
-            return $"Auto | Kulu: {ArvutaKulu()} | Vahemaa: {ArvutaVahemaa()} km";
+            return $"Auto | Kütuse kulu: {ArvutaKulu()} | Vahemaa: {ArvutaVahemaa()} km";
         }
 
 

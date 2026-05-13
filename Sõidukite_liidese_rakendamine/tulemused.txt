@@ -1,2 +1,4 @@
-Auto | Kulu: 4,2 | Vahemaa: 7 km
+Auto | Kütuse kulu: 3,6 | Vahemaa: 6 km
+
+Jalgratas | Kulu: ei kuluta kütust | Vahemaa: 6 km
 
